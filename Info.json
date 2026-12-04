@@ -1,0 +1,9 @@
+{
+  "Id": "BetterBoomboxMounts",
+  "DisplayName": "Better Boombox Mounts",
+  "Author": "Musicdad",
+  "Version": "1.0.0",
+  "ManagerVersion": "0.27.3",
+  "EntryMethod": "BetterBoomboxMounts.Main.Load",
+  "AssemblyName": "BetterBoomboxMounts.dll"
+}
